@@ -1,0 +1,31 @@
+OrderID,Start_Location,End_Location,distance_km,time_min,Traffic,TimeOfDay,delay,traffic_num,time_of_day_num,stops,congestion_index
+1,Mansarovar,MI Road,6.2,18,High,Evening,2.9,3,3,2,90
+2,Vaishali Nagar,Malviya Nagar,8.5,25,Medium,Afternoon,2.94,2,2,1,70
+3,Jagatpura,Sitapura,3.2,12,Low,Morning,3.75,1,1,0,40
+4,MI Road,Bani Park,4.1,15,High,Evening,3.66,3,3,2,90
+5,Malviya Nagar,Tonk Road,2.5,10,Medium,Afternoon,4,2,2,1,70
+6,Vaishali Nagar,Ajmer Road,5.8,20,High,Evening,3.45,3,3,2,90
+7,Mansarovar,Jagatpura,7,22,Medium,Afternoon,3.14,2,2,1,70
+8,Bani Park,Civil Lines,3.5,14,Low,Morning,4,1,1,0,40
+9,MI Road,Civil Lines,2.8,11,Medium,Afternoon,3.93,2,2,1,70
+10,Jagatpura,Malviya Nagar,4,13,Low,Morning,3.25,1,1,0,40
+11,Mansarovar,Vaishali Nagar,9.2,28,High,Evening,3.04,3,3,2,90
+12,Tonk Road,Sitapura,5.5,17,Medium,Afternoon,3.09,2,2,1,70
+13,Civil Lines,Bani Park,3,12,Low,Morning,4,1,1,0,40
+14,Ajmer Road,MI Road,6.5,21,High,Evening,3.23,3,3,2,90
+15,Malviya Nagar,Jagatpura,3.8,14,Medium,Afternoon,3.68,2,2,1,70
+16,Vaishali Nagar,Civil Lines,4.6,16,Medium,Afternoon,3.48,2,2,1,70
+17,Mansarovar,Tonk Road,5.2,18,High,Evening,3.46,3,3,2,90
+18,Sitapura,Jagatpura,2.9,10,Low,Morning,3.45,1,1,0,40
+19,MI Road,Vaishali Nagar,7.5,24,High,Evening,3.2,3,3,2,90
+20,Civil Lines,Mansarovar,6.8,20,Medium,Afternoon,2.94,2,2,1,70
+21,Bani Park,Ajmer Road,4.7,17,Medium,Afternoon,3.62,2,2,1,70
+22,Jagatpura,MI Road,8,26,High,Evening,3.25,3,3,2,90
+23,Malviya Nagar,Mansarovar,6,19,Medium,Afternoon,3.17,2,2,1,70
+24,Vaishali Nagar,Bani Park,5,18,High,Evening,3.6,3,3,2,90
+25,Tonk Road,Civil Lines,6.3,20,Medium,Afternoon,3.17,2,2,1,70
+26,Sitapura,Malviya Nagar,3.4,12,Low,Morning,3.53,1,1,0,40
+27,Ajmer Road,Mansarovar,7.1,23,High,Evening,3.24,3,3,2,90
+28,Civil Lines,Jagatpura,7.8,24,Medium,Afternoon,3.08,2,2,1,70
+29,Bani Park,MI Road,2.6,11,Low,Morning,4.23,1,1,0,40
+30,Malviya Nagar,Vaishali Nagar,8.8,27,High,Evening,3.07,3,3,2,90
